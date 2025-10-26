@@ -1,0 +1,12 @@
+mean_net_dnn_dim: 64
+mean_net_output_type: scalar
+mean_net_range_clipping: true
+s3prl_name: wav2vec2
+ssl_model_layer_idx: -1
+mean_net_input_dim: 768
+output_type: scalar
+num_tokens: 8
+num_attention_layers: 4
+bottleneck_dim: 192
+cochlea_dim: 80
+ssl_output_dim: 768
